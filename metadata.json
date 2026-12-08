@@ -1,0 +1,8 @@
+{
+  "name": "MOKAI Café — Bandra West, Mumbai",
+  "description": "An Asian-inspired speciality coffeehouse, ceremonial Uji matcha bar, and all-day dining café in Pali Hill, Bandra West, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
